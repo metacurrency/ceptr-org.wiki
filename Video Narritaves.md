@@ -1,20 +1,20 @@
-| Video Narratives |  | Jarod Holtz | Jarod Holtz, Nicholas, Perrin | Content and ideas for narratives | crowdfunding video(s) and short storytelling pieces |  |  | "Doing ladder" doc |  |  |
-# <Name> Do-op
+# Video Narratives Do-op
 
 ## Intention
 <Intention>
 
 ## Coherence Holders
-- <Coherence Holder>
+- Jarod Holtz
 
 ## Team
-<Team>
+- Jarod Holtz
+- Nicholas Perrin
 
 ## Inputs
-<Inputs>
+Content and ideas for narratives
 
 ## Outputs
-<Outputs>
+crowdfunding video(s) and short storytelling pieces
 
 ## Participation Protocol
 <Participation>
@@ -23,7 +23,7 @@
 <Visibility>
 
 ## Range of Operating Tolerance for Health
-<Tolerance>
+"Doing ladder" doc
 
 ## Holoptic Protocol
 <Holoptic>
