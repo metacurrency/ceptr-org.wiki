@@ -6,7 +6,7 @@
 ## Coherence Holders
 - Jarod Holtz
 
-## Team
+## Team Members
 - Jarod Holtz
 - Nicholas Perrin
 
