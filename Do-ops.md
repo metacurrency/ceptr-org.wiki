@@ -9,6 +9,8 @@
 | NAME | INTENTION | COHERENCE HOLDER | SOURCE TEAM | INPUTS | OUTPUTS | PARTICIPATION PROTOCOL | VISIBILITY PROTOCOL | RANGE OF OPERATING TOLERANCE FOR HEALTH | HOLOPTIC PROTOCOL | COMMUNICATION HUB |
 | :--------------- | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | :---------------: | ---------------: |
  | Resource Flow  | Developer Community Relationships and Grant/Fellowshp Cultivation | Jennifer Sertl | Jennifer Sertl, Art Brock, Tapan Bhargave, Nicholas Perrin, Ferananda Ibarra, (Jeff Clearwater as WSC resource) | Publications we need to be writing for/ events where we need presence | Use Case Stories/Testimonials  Grant/Fellowship Awards/Corporate Licence Agreements | Participation protocol in development  | Follow our accounts on slack/hackpad notes | Resource matrix in development | Weekly calls  |  [Resource Flow Slack Channel](https://ceptr.slack.com/messages/resource-flow/files/F403WQSB1/) |
+
+
 Ally Certification
 Applications Ecosystem
 Cartographers
