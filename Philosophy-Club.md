@@ -12,10 +12,12 @@ Matthew Schutte
 Matthew Schutte, Topaz Ross Kelso, Robert Best, Christian Crawford, (Anders Aamodt as resource)
 
 ## Inputs
-Written pieces. Meetings. Discussions.
+Written pieces. 
+Online discussions.
 
 ## Outputs
-Written Pieces (possibly improved). Recordings. Notes.
+Written Pieces (possibly improved). 
+Recordings. 
 
 ## Participation Protocol
 Meetings are at Noon EST on the 1st and 3rd Saturday of each month in our [Zoom Room](https://zoom.us/j/2184944435). 
@@ -28,7 +30,7 @@ At least one week prior to each meeting, the convener will select a topic piece 
 Please read the topic piece prior to joining the call.
 
 ## Visibility Protocol
-Thought pieces and links to recordings are stored at -- NEED URL!
+Thought pieces and links to recordings are stored in the [Philosophy Do-op Archive](https://github.com/metacurrency/ceptr-org/wiki/Philosophy-Do-op-Archive)
 
 ## Range of Operating Tolerance for Health
 Count of number of pieces per six month (aim: one/mo)
