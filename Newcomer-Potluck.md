@@ -1,11 +1,10 @@
-| Newcomer Potluck | default |  |  | people | upgraded experience of membership for participation |  |  |  | Original CI on quarterly call |  |
-# <Name> Do-op
+# Newcomer Potluck Do-op
 
 ## Intention
-<Intention>
+Quarterly online Social Gathering to get to know members new and old, play together and keep it "human."
 
 ## Coherence Holders
-- <Coherence Holder>
+<Coherence Holder>
 
 ## Team
 <Team>
@@ -14,13 +13,13 @@
 <Inputs>
 
 ## Outputs
-<Outputs>
+upgraded experience of membership for participation
 
 ## Participation Protocol
 <Participation>
 
 ## Visibility Protocol
-<Visibility>
+Original Collective Intelligence on quarterly call 
 
 ## Range of Operating Tolerance for Health
 <Tolerance>
