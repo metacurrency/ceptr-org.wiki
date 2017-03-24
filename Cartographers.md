@@ -7,7 +7,8 @@ To make sense of the do-ops and their I/O, at various scales, and produce visual
 Robert Best
 
 ## Team
-Robert Best, Anders Aamodt
+* Robert Best
+* Anders Aamodt
 
 ## Inputs
 Information from the Hol-op . ALso, this spreadsheet to start. Any space, or document that defines more clearly what a do-op is for, and what their inputs and outputs are
