@@ -1,8 +1,7 @@
-| Hol-op | holoptocism across do-ops for coordination | Art Brock | designated reps from other do-ops | information from all do-ops, participation from actors in the do-ops | dashboard/minutes/wiki/etc |  |  |  | Original CI on monthly call, with recorded notes | [Holop Slack Channel](https://ceptr.slack.com/messages/hol-op/) |
-# <Name> Do-op
+# Hol-op Do-op
 
 ## Intention
-holoptocism across do-ops for coordination
+holoptocism (global visibility) across do-ops for coordination
 
 ## Coherence Holders
 - Art Brock
