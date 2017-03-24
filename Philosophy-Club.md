@@ -9,11 +9,11 @@
 Matthew Schutte
 
 ## Team
-Matthew Schutte
-Topaz Ross Kelso
-Robert Best
-Christian Crawford
-(Anders Aamodt as resource)
+* Matthew Schutte
+* Topaz Ross Kelso
+* Robert Best
+* Christian Crawford
+* (Anders Aamodt as resource)
 
 ## Inputs
 Written pieces. 
