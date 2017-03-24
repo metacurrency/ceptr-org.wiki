@@ -1,5 +1,3 @@
-#Philosophy Do-op Archive
-
 ## September 17th, 2016
 ### TOPIC AND SUMMARY
 Interface Theory of Perception from Hoffman, Singh and Prakesh):
