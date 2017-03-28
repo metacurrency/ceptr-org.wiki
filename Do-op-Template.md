@@ -4,7 +4,7 @@
 <Intention>
 
 ## Coherence Holders
-- <Coherence Holder>
+<Coherence Holder>
 
 ## Team
 <Team>
