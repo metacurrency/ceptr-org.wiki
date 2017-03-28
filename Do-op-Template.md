@@ -10,7 +10,7 @@
  [ ] Who is going to be responsible for sharing the Do-op's activities with the larger community?
  [ ] Create a copy of the [Do-op Template](https://github.com/metacurrency/ceptr-org/wiki/Do-op-Template).
  [ ] Fill in the fields
-## Intention // What do you want this Do-op to accomplish
+## Intention [//]: # What do you want this Do-op to accomplish
 <Intention>
 
 ## Coherence Holders
