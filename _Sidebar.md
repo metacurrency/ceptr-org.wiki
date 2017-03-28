@@ -1,6 +1,7 @@
  - [Home / Intro](Home)
  - [Do-ops List](Do-ops)
  - [[Do-op Template]]
+ - [[Do-op Startup Process]]
  - [Hol-op](Hol-op)
 
 #### Do-Ops
