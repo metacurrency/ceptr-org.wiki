@@ -13,4 +13,4 @@ The large scale coordination between do-ops currently happens on our monthly hol
  * Our working groups are called "Do-ops."
  * Each Do-op makes its own "Protocols For Participation."
  * [Overview of existing Do-ops](https://github.com/metacurrency/ceptr-org/wiki/Ceptr-Do-ops)
- * Don't see a Do-op that fits the "group work" that you want to participate in?  Start one! [Do-op startup process here](link)
+ * Don't see a Do-op that fits the "group work" that you want to participate in?  Start one using our [Do-op startup process](https://github.com/metacurrency/ceptr-org/wiki/How-to-create-a-do-op).
