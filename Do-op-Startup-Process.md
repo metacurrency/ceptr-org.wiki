@@ -1,5 +1,8 @@
-So you want to create a do-op?
+# So you want to create a do-op?
+## The "anti-redundency, let's not duplicate effort" check 
+Take a glance at the existing do-ops and maybe reach out to their members to make sure that a 
 
+## Setting up your Do-op on the wiki (so everybody else knows you exist)
 1.  right click on the pen icon in the right sidebar and select "Open Link in New Window" (to edit the sidebar while being able to follow these instructions)
 2.   Under the Do-ops section, add a new entry with your do-op name using this structure: - [[Our Do-op Name]]
 3.   When you are finished, near the bottom, add an "edit message" like "updated sidebar with blah blah do op" and click save
