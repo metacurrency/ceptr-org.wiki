@@ -1,6 +1,6 @@
 So you want to create a do-op?
 
-- [ ] click pen icon in the right sidebar (to edit the sidebar)
+- [ ] right click on the pen icon in the right sidebar and select "open in new window" (to edit the sidebar while being able to follow these instructions)
 - [ ] Under the Do-ops section, add a new entry with your do-op name using this structure: - [[Our Do-op Name]]
 - [ ] When you are finished, near the bottom, add an "edit message" like "updated sidebar with blah blah do op" and click save
 - [ ] Go to the [Do-op Template](https://github.com/metacurrency/ceptr-org/wiki/Do-op-Template).
