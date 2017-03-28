@@ -7,7 +7,7 @@
 #### Do-Ops
  - [[Applications Ecosystem]]
  - [[Cartographers]]
- - [[Crypto Webinar Series]]
+ - [[Webinars]]
  - [[Dev Documentation]]
  - [[Hol-op]]
  - [[Newcomer Potluck]]
