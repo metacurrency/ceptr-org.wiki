@@ -1,4 +1,4 @@
-# Webinar Do-op
+# Webinars Do-op
 
 ## Intention
 Plan, record, and launch webinar series for crypto-currency design
