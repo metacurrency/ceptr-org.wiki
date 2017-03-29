@@ -1,13 +1,25 @@
 # Welcome to the [Ceptr](http://ceptr.org) Organizational wiki!
 
-The Ceptr project operates as a [[do-ocracy]]. Unlike a meritocracy which is based on the merit of one's past performance, a [[do-ocracy]] is based on empowering those who commit to "DO" things.
+## A Do-ocracy
+We're trying to organize Ceptr as a do-ocracy -- meaning that we want to empower those who will step forward to take action.  Unlike a meritocracy which is based on the merit of one's past performance, a [[do-ocracy]] is based on empowering those who commit to "DO" things.
+
+In a Ceptr mindset, we look at "doing" as an operation which takes certain kinds of inputs and transforms them into certain kinds of outputs. For example, the cartographers do-op takes information about what the various workgroups are producing as inputs.  They use that info to create maps that make all of that activity easier to understand.  So in this do-op, the info about workgroup activity are the inputs.  The maps are the outputs.  And the activity of the cartographers is the transformation of workgroup activity info into easy to understand maps.
+
+## Do-ops
+Our working groups are called Do-ops.  We liked the play of do-op(erations) with both do-ocracy and co-ops (and truthfully, Arthur also liked the silly pun of the sound of "doo wop" music, and thinks we should make a theme song to the tune of "Let's go to the hop" --> "Let's join a do-op! Or maybe... Let's start a do-op...")
+
+We know that this approach is likely to be somewhat chaotic, and may produce inefficiencies like duplicate work, or work that the rest of the ecosystem may not find as valuable as was hoped in doing it. But we don't have the manpower, means, energy, structures, attention, and context, for "management" of people's work in a more traditional sense (and we don't want to function in that sort of top-down manner).  So this seemed like the best way to foster an emergent, co-creative ecosystem.
 
 This means as much as possible we empower you to do what you want to do, and contribute however you feel you can best contribute. However, coordination with others is still necessary, so people who want do work in any domain organize themselves into to teams we call do-ops (like co-ops with a focus on action).
 
 You can join [existing do-ops](do-ops-list) by navigating their participation protocols (sometimes some orientation, expertise, or familiarity with the tools they use to coordinate is required). You can create a new do-op by sharing its [profile](do-op-template) with the rest of the project here on this wiki.
 
-The large scale coordination between do-ops currently happens on our monthly hol-op calls (hol-opticism).
+## Hol-optic Tools
+With lots of groups doing lots of things, there will be some chaos and that can be hard to keep track of.  
 
+In order to help make this activity sense-able for everyone else, we are making use of Hol-op(tic tools) (which give people a view of the "whole") -- having a slack channel, regular calls, maps and other means... so that each of the do-ops can make their activity visible (in summary form) to the rest of the community.  This holopticism improves the coordination of the whole organization.  
+
+Large scale coordination between do-ops currently happens on our monthly hol-op calls (hol-opticism).
 
  * Ceptr is organized as a Do-ocracy, which empowers individuals who actually "DO."
  * Our working groups are called "Do-ops."
