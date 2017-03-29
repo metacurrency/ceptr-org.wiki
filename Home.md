@@ -10,10 +10,13 @@
 ## A Do-ocracy
 Ceptr is organized as a do-ocracy -- meaning that we want to empower those who will step forward to take action.  Unlike a meritocracy which is based on the merit of one's past performance, a [[do-ocracy]] is based on empowering those who commit to "DO" things.
 
-In a Ceptr mindset, we look at "doing" as an operation which takes certain kinds of inputs and transforms them into certain kinds of outputs. For example, the cartographers do-op takes information about what the various workgroups are producing as inputs.  They use that info to create maps that make all of that activity easier to understand.  So in this do-op, the info about workgroup activity are the inputs.  The maps are the outputs.  And the activity of the cartographers is the transformation of workgroup activity info into easy to understand maps.
+In a Ceptr mindset, we look at "doing" as an operation which takes certain kinds of inputs and transforms them into certain kinds of outputs. For example, the cartographers do-op takes information about what the various workgroups are producing as inputs.  They use that info to create maps that make all of that activity easier to understand.  So in this do-op, 
+* the info about workgroup activity are the inputs  
+* The maps are the outputs, and 
+* the transformation of workgroup activity info into easy to understand maps is the "doing."
 
 ## Do-ops
-This means as much as possible, we empower you to do what you want to do, and contribute however you feel you can best contribute. However, coordination with others is still necessary, so people who want do work in any domain organize themselves into working teams called do-ops (like co-ops with a focus on action).
+As much as possible, we empower you to do what you want to do, and contribute however you feel you can best contribute. However, coordination with others is still necessary, so people who want do work in any domain organize themselves into working teams called do-ops (like co-ops with a focus on action).
 
 Why call them do-ops?  
 We liked the play of do-op(erations) with both do-ocracy and co-ops (and truthfully, Arthur also liked the silly pun of the sound of "doo wop" music, and thinks we should make a theme song to the tune of "Let's go to the hop" --> "Let's join a do-op! Or maybe... Let's start a do-op...")
