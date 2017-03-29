@@ -22,7 +22,7 @@ In order to help make this activity sense-able for everyone else, we are making 
 Large scale coordination between do-ops currently happens on our monthly hol-op calls.
 
 ## How to get involved
-You can join [existing do-ops](do-ops-list) by navigating their participation protocols (sometimes some orientation, expertise, or familiarity with the tools they use to coordinate is required). 
+You can join [existing do-ops](do-ops-list) by navigating their participation protocols (sometimes some orientation, expertise, or familiarity with the tools they use to coordinate is required). Or you can start a do-op using our [Do-op startup process](https://github.com/metacurrency/ceptr-org/wiki/Do-op-Startup-Process).
 
 ## Summary
  * Ceptr is organized as a Do-ocracy, which empowers individuals who actually "DO."
