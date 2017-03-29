@@ -5,6 +5,7 @@ Take a glance at the existing do-ops and maybe reach out to their members to mak
 ## Creating Coherence
 In order to effectively transform inputs into outputs, your do-op is going to need clarity about:
 * The intention of the group
+* Name of the Do-op
 * Inputs
 * Outputs
 * Participation Protocol (what does it take to enter the do-op, participate in the do-op, exit the do-op?)
