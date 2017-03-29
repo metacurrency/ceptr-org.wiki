@@ -2,6 +2,15 @@
 ## The "anti-redundency, let's not duplicate effort" check 
 Take a glance at the existing do-ops and maybe reach out to their members to make sure that a 
 
+## Creating Coherence
+In order to effectively transform inputs into outputs, your do-op is going to need clarity about:
+* The intention of the group
+* Inputs
+* Outputs
+* Participation Protocol (what does it take to enter the do-op, participate in the do-op, exit the do-op?)
+* Coherence holder(s)
+* Communication Channels (Are you holding meetings? When and where? Are you generating artifacts? Where? 
+
 ## Setting up your Do-op on the wiki (so everybody else knows you exist)
 1.  right click on the pen icon in the right sidebar and select "Open Link in New Window" (to edit the sidebar while being able to follow these instructions)
 2.   Under the Do-ops section, add a new entry with your do-op name using this structure: - [[Our Do-op Name]]
