@@ -11,7 +11,7 @@ Jarod Holtz
 
 ## Team
  [//]: # (Who else is participating?)
-Arthur Brock, Mary Camacho, Matthew Schutte (& sometimes Eric Harris-Braun)
+Arthur Brock, Mary Camacho, Matthew Schutte (& sometimes Eric Harris-Braun & Fer)
 
 ## Inputs
  [//]: # (What inputs will it need?)
@@ -22,9 +22,14 @@ Completed do-op profiles from other teams so that we can support information and
 Manage distribution of financial and real resources for teams and people. Enhancements to teams and do-ops. Legal documents, licenses. Strategic partnerships and relationships. Training and development for team members and coherence holders. Support structures / management structures for productivity, activities, and resource flows.
 
 ## Participation Protocol
- [//]: # (How do people join the do-op?) By invitation of existing do-op members. Contact the coherence holder if you are interested in taking on weekly accountabilities in this domain.
- [//]: # (What are the agreements that people will adhere to as participants of the do-op?) Weekly meetings. Task tickets. Performance metrics for accountabilities.
- [//]: # (How do people leave or get expelled from the do-op?) Individuals can opt to leave, or the team can identify patterns of interference, distraction, or poor fit and have someone (probably Arthur as bad-cop?) have a conversation for required shifts or departure.
+**How do people join the do-op?**
+ : By invitation of existing do-op members. Contact the coherence holder if you are interested in taking on weekly accountabilities in this domain.
+
+**What are the agreements that people will adhere to as participants of the do-op?** 
+ : Weekly meetings. Task tickets. Performance metrics for accountabilities.
+
+**How do people leave or get expelled from the do-op?**
+ : Individuals can opt to leave, or the team can identify patterns of interference, distraction, or poor fit and have someone (probably Arthur as bad-cop?) have a conversation for required shifts or departure.
 
 ## Visibility Protocol
  [//]: # (How will others find out about the work of the do-op? Publications? Events?)
