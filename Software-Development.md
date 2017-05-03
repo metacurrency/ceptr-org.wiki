@@ -11,6 +11,8 @@ Build code artifacts that implement the ceptr vision
 - Art Brock
 - Anders Aamodt
 - Christian Crawford
+- Christopher Reay
+- Nicolas Luck
 
 ## Inputs
 Architectural design specs (via white papers, and roadmap docs from dev-docs do-op)
