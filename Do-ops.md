@@ -1,7 +1,5 @@
 # Active Ceptr Do-ops
 
-<style>#wiki-body {width:100%;}</style>
-
 | NAME | INTENTION | PARTICIPATION PROTOCOL |
 | :--------------- | :----------------------- | :--------------- | 
  | _Example_ | _(default= transform input to output)_ | _specifies how humans cross in and out of the membrane as participants_ |
