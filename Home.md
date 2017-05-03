@@ -4,7 +4,7 @@
  * Ceptr is organized as a Do-ocracy, which empowers individuals who actually "DO."
  * Our working groups are called "Do-ops."
  * Each Do-op makes its own "Protocols For Participation."
- * [Overview of existing Do-ops](https://github.com/metacurrency/ceptr-org/wiki/Ceptr-Do-ops)
+ * [Overview of existing Do-ops](https://github.com/metacurrency/ceptr-org/wiki/Do-ops)
  * Don't see a Do-op that fits the "group work" that you want to participate in?  Start one using our [Do-op startup process](https://github.com/metacurrency/ceptr-org/wiki/Do-op-Startup-Process).
 
 ## A Do-ocracy
@@ -32,4 +32,4 @@ In order to help make this activity sense-able for everyone else, we are making 
 Large scale coordination between do-ops currently happens on our monthly hol-op calls.
 
 ## How to get involved
-You can join [existing do-ops](do-ops-list) by navigating their participation protocols (sometimes some orientation, expertise, or familiarity with the tools they use to coordinate is required). Or you can start a do-op using our [Do-op startup process](https://github.com/metacurrency/ceptr-org/wiki/Do-op-Startup-Process).
+You can join [existing do-ops](https://github.com/metacurrency/ceptr-org/wiki/Do-ops) by navigating their participation protocols (sometimes some orientation, expertise, or familiarity with the tools they use to coordinate is required). Or you can start a do-op using our [Do-op startup process](https://github.com/metacurrency/ceptr-org/wiki/Do-op-Startup-Process).
