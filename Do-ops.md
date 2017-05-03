@@ -1,11 +1,14 @@
 # Active Ceptr Do-ops
+
 <style>#wiki-body {width:100%;}</style>
+
 | NAME | INTENTION | PARTICIPATION PROTOCOL |
 | :--------------- | :----------------------- | :--------------- | 
  | _Example_ | _(default= transform input to output)_ | _specifies how humans cross in and out of the membrane as participants_ |
  | Ally Certification |  |  |
  | [Applications Ecosystem](https://github.com/metacurrency/ceptr-org/wiki/Applications-Ecosystem) | Interface with people wanting to build their projects on top of Ceptr |  |
  | [Cartographers](https://github.com/metacurrency/ceptr-org/wiki/Cartographers) | To make sense of the do-ops and their I/O, at various scales, and produce visualizations that are useful for holopticism. |  |
+ | [Ceptr Biz](https://github.com/metacurrency/ceptr-org/wiki/Ceptr-Biz) | Build the business structures, management, and accountability for launching Ceptr & STC | Invitation by member of Biz team. If you have interest in taking on weekly accountabilities in this domain, please contact Coherence Holder. |
  | [Crypto Webinar Series](https://github.com/metacurrency/ceptr-org/wiki/Crypto-Webinar-Series) | Plan, record, and launch webinar series for crypto-currency design  |  |
  | [Dev Documentation](https://github.com/metacurrency/ceptr-org/wiki/Dev-Documentation) | Provide clarity for developers about where Ceptr is going and documentation for how to contribute to building it  | Join Hangouts on Tuesdays Noon EST and Friday Noon EST on the [Dev Hangout](http://ceptr.org/devchat). Additional tasks declared/reported there. |
  | [Hol-op](https://github.com/metacurrency/ceptr-org/wiki/Hol-op) |  holoptocism across do-ops for coordination  |  |
