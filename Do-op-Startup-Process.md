@@ -1,6 +1,6 @@
 # So you want to create a do-op?
 ## The "anti-redundency, let's not duplicate effort" check 
-Take a glance at the existing do-ops and maybe reach out to their members to make sure that a 
+Look at the existing do-ops in the sidebar to the right, and make sure that there isn't already a group similar to what you want to do. If there is, please contact that group and see how to coordinate your efforts with them. If there's not already a team doing that work, or if you can't find a way to work with that team, then start your own do-op!
 
 ## Creating Coherence
 In order to effectively transform inputs into outputs, your do-op is going to need clarity about:
