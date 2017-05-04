@@ -11,7 +11,7 @@ Jarod Holtz
 
 ## Team
  [//]: # (Who else is participating?)
-Arthur Brock, Mary Camacho, Matthew Schutte (& sometimes Eric Harris-Braun & Fer)
+Arthur Brock, Mary Camacho, Matthew Schutte (& sometimes Eric Harris-Braun & Ferananda Ibarra)
 
 ## Inputs
  [//]: # (What inputs will it need?)
