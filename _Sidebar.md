@@ -12,7 +12,7 @@
  - [[Dev Documentation]]
  - [[Hol-op]]
  - [[Newcomer Potluck]]
- - [[Philosophy Club]]
+ - [[Ceptr Salons]]
  - [[Social Media]]
  - [[Software Development]]
  - [[Video Narratives]]
