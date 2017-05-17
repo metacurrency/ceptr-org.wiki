@@ -1,4 +1,4 @@
-# Philosophy Do-op
+# Ceptr Salons Do-op
 
 ## Intention
 1) Satisfy members desire to explore the fields of philosophical inquiry. 
