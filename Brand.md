@@ -1,7 +1,6 @@
 # Brand Do-op 
-This is a placeholder wiki page. This do-op is waiting for a coherence holder to fill in the details.
  [//]: # (What do you want to call yourselves? Edit the above name)
-
+This is a placeholder wiki page. This do-op is waiting for a coherence holder to fill in the details.
 ## Intention
  [//]: # (What do you want this Do-op to accomplish?)
 
