@@ -1,31 +1,32 @@
 # Newcomer Potluck Do-op
 
 ## Intention
-Quarterly online Social Gathering to get to know members new and old, play together and keep it "human."
+Monthly online social gathering to get to know members new and old, play together, and keep it "human."
 
 ## Coherence Holders
-<Coherence Holder>
+Matthew Schutte
+Nicholas Perrin
 
 ## Team
-<Team>
+Anyone on the Slack
 
 ## Inputs
-<Inputs>
+Goodwill and Conversation
 
 ## Outputs
-upgraded experience of membership for participation
+Monthly Social Gatherings that contribute to overall culture and coherence of the group through receiving one another in low-barrier human conversation.  
 
 ## Participation Protocol
-<Participation>
+Show up to gathering when you are inclined.
 
 ## Visibility Protocol
-Original Collective Intelligence on quarterly call 
+Nicholas or Matthew will invite people to the event every month on Slack in the #general channel, and then send out a reminder a few days before the event. The event will also be visible on the Ceptr calendar.
 
 ## Range of Operating Tolerance for Health
-<Tolerance>
+This is a purposely underdetermined space. All are welcome, but abusive behaviour is not. Ceptr core members will lightly mediate the conversation, and ensure it remains a healthy space as per general protocols of inclusion. Zoom room moderator and Ceptr core members reserve the right to remove people from chat for abusive behaviour, although we sincerely hope it never comes close to that. This is not a space for debate in the first place. 
 
 ## Holoptic Protocol
-<Holoptic>
+This event is about the low-level personal intangibles that make trust and holopticism possible in the first place. It will continue to hold that space and announce itself as such.
 
 ## Communication Hub
-<Communication>
+https://zoom.us/j/2184944435
