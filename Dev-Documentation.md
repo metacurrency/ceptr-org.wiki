@@ -19,7 +19,7 @@ Technology Overview & Roadmap, Docs to enable devs build the software on the roa
 Hangouts on Tuesdays Noon EST and Friday Noon EST on the [Dev Hangout](http://ceptr.org/devchat). Additional tasks declared/reported there. 
 
 ## Visibility Protocol
-Documentation tasks and early drafts in [this spreadsheet](https://docs.google.com/spreadsheets/d/1X9MB7JVKZ2_nvaC9jIAQRAdFwyDiJbArLPCz8g4PVQg/edit#gid=725181120) Docs published to [github repos for each project](http://github.org/metacurrency) 
+Documentation tasks and early drafts in [this spreadsheet](https://docs.google.com/spreadsheets/d/1X9MB7JVKZ2_nvaC9jIAQRAdFwyDiJbArLPCz8g4PVQg/edit#gid=725181120) Docs published to [github repos for each project](http://github.com/metacurrency) 
 
 ## Range of Operating Tolerance for Health
 Publishing new dev-doc content every week. Can check for recent commits in git projects. 
