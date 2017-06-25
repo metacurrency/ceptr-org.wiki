@@ -33,7 +33,7 @@ Manage distribution of financial and real resources for teams and people. Enhanc
 
 ## Visibility Protocol
  [//]: # (How will others find out about the work of the do-op? Publications? Events?)
-Biz team is using this ceptr-org repository for information sharing, tickets and coordination. You could say that even these do-op pages are a part of the running the Ceptr Biz.
+Biz team is using [a Trello board](https://trello.com/b/W8kEehmq/ceptr-bizop-sprintboard) for tickets and coordination. We are also trying to support the do-ops in completing their designs and sharing them on this wiki. You could say that even these do-op pages are a part of the running the Ceptr Biz.
 
 ## Range of Operating Tolerance for Health
  [//]: # (What are you going to use to measure whether the Do-op is thriving? Describe the ends of that health spectrum.)
