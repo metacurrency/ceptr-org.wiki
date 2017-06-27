@@ -1,33 +1,40 @@
 # Social Media Do-op
 
 ## Intention
-Lighthouse Pulse
+To engage with and sense our broader community, and promote awareness and conversation around the many facets of the Metacurrency project. 
 
 ## Coherence Holders
 Ferananda Ibarra
 
 ## Team
 * Ferananda Ibarra
-* Jennifer Sertl
 * Robert Best
+* Jennifer Sertl
+* Micah Jefferson
+* Dakota Kaiser
 
 ## Inputs
-SNA, creating lists and tools to connect with influencers. Preparing for webinar campaign.  Taking care of 3 main twitter handles.  Preparing a proposal to receive some money for community Dev.
+Suggestions of people/projects to track and engage with. Suggestions of keywords/topics/audiences to build a reputation around. Social Network data, such as associations/relations between: People, Projects, Social Media Accounts, Topics, Events, Hashtags, etc. Suggestions of strategies for our campaigns. Sharing of notable experiences happening within our team, and from our broader community and events. Engagement and conversations happening with our various social media accounts. Social data mining/collection.
 
 ## Outputs
-Tweets, SNA analysis, lists, FB Posts, following the energy of the engagement with the writing pieces, # followers 1777, community engagement, meme creation, hashtag positioning, support to other do-ops.
+Tweets/Posts, Social Network Analysis, influencer lists, promotion of media created by our network, community engagement, campaigns, meme creation, hashtag positioning, promoting work from other do-ops.
 
 ## Participation Protocol
-Ask and you will be granted keys to the Queendom. Willigness to do some SM Action
+* Join our [slack channel](https://ceptr.slack.com/messages/socialmedia_do-op/) and participate in any way to like! If you don't have clear ideas on how you could contribute, just show up to chat and we can figure that out together.
 
 ## Visibility Protocol
-Follow our accounts, #socialmedia channel on slack, hackpad notes, calls, lists, posts
+* Follow our social media accounts
+* Join the [Social Media Do-Op's Slack Channel](https://ceptr.slack.com/messages/socialmedia_do-op/)
+* Participation in weekly Do-op meetings (Typically Tuesdays @ noon EST using Zoom)
+* Observe notes taken during our weekly meetings: ([Our HackMD](https://hackmd.io/EYMwrATA7ApjwFoAMBDAJgNgQFjAYwGYEBOMKYhApNADhg1KjTQEYg==))
 
 ## Range of Operating Tolerance for Health
-Healthy and growing SM accounts and community engagement.
+* Healthy and growing Social Media accounts and community engagement
+* Regular meetings and communication happening with the do-op members
 
 ## Holoptic Protocol
-Original CI on monthly call, with recorded notes and many documents on SNA.  Main place at:  [Social Media Hackpad](https://metacurrency.hackpad.com/SocialMedia-Do-op-i9RF4x6T82y)
+* Participating in the Monthly Hol-op calls
+* Other coordination happens in our [slack channel](https://ceptr.slack.com/messages/socialmedia_do-op/)
 
 ## Communication Hub
-[Social Media Slack Channel](https://ceptr.slack.com/messages/socialmedia_do-op/)
+[Social Media Do-Op's Slack Channel](https://ceptr.slack.com/messages/socialmedia_do-op/)
