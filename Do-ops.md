@@ -2,7 +2,7 @@
 
 | NAME | INTENTION | LOCATIONS | PARTICIPATION PROTOCOL |
 | :--------------- | :----------------------- | :--------------- | :---------------|
- | _Example_ | _Slack username or someone@email.com_ | _(default= transform input to output)_ | _important URLs and documents_ | _specifies how humans cross in and out of the membrane as participants_ |
+ | _Example_ | _(default= transform input to output)_ | _important URLs and documents_ | _specifies how humans cross in and out of the membrane as participants_ |
  | Ally Certification |  |  |
  | [Applications Ecosystem](https://github.com/metacurrency/ceptr-org/wiki/Applications-Ecosystem) | Interface with people wanting to build their projects on top of Ceptr |  |  |
  | [Cartographers](https://github.com/metacurrency/ceptr-org/wiki/Cartographers) | To make sense of the do-ops and their I/O, at various scales, and produce visualizations that are useful for holopticism. |  |  |
