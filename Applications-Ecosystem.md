@@ -4,7 +4,7 @@
 Interface with people wanting to build their projects on top of Ceptr
 
 ## Coherence Holders
-Art Brock
+Tapan Bhargrave
 
 ## Team
 * Art Brock
