@@ -16,3 +16,5 @@
  | [Social Media](https://github.com/metacurrency/ceptr-org/wiki/Social-Media) Lighthouse Pulse  |  Ask and you will be granted keys to the Queendom. Willigness to do some SM Action |  |
  | [Software development](https://github.com/metacurrency/ceptr-org/wiki/Software-Development) | Build code artifacts that implement the ceptr vision |  | schedule pair-coding time with Eric to get off the ground, work on tickets from the waffle(s) and submit pull requests |  |
  | [Writing, Publishing, Sharing](https://github.com/metacurrency/ceptr-org/wiki/Writing%2C-Publishing%2C-Sharing) | Write deeper idea stuff, white papers, blog posts, web site, maybe other media (video/audio/podcast) |  |  |
+
+This page is being curated by [Anders Aamodt](mailto:anders.aamodt@gmail.com) as part of the onboarding do-op.
