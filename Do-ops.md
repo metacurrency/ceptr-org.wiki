@@ -1,7 +1,7 @@
 # Active Ceptr Do-ops
 
 | NAME | POINT PERSON | INTENTION | LOCATIONS | PARTICIPATION PROTOCOL |
-| :--------------- | :----------------------- | :--------------- | 
+| :--------------- | :---------- | :----------------------- | :--------------- | :---------------|
  | _Example_ | _Slack username or someone@email.com_ | _(default= transform input to output)_ | _important URLs and documents_ | _specifies how humans cross in and out of the membrane as participants_ |
  | Ally Certification |  |  |  |  |
  | [Applications Ecosystem](https://github.com/metacurrency/ceptr-org/wiki/Applications-Ecosystem) |  | Interface with people wanting to build their projects on top of Ceptr |  |  |
