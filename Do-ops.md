@@ -10,7 +10,7 @@
  | Onboarding | To create an updated list of do-ops  | Contact Ronen, Tim, or Anders | [central DynaList](https://dynalist.io/d/9ETck_s9uTUnyA5pISOKyY5I), #do-op_onboarding on ceptr.slack.com |
  | [Social Media](https://github.com/metacurrency/ceptr-org/wiki/Social-Media) Lighthouse Pulse  |  Ask and you will be granted keys to the Queendom. Willigness to do some SM Action |  |
  | [Software development](https://github.com/metacurrency/ceptr-org/wiki/Software-Development) | Build code artifacts that implement the ceptr vision |  | schedule pair-coding time with Eric to get off the ground, work on tickets from the waffle(s) and submit pull requests |  |
- | Wealth Stewardship |  |  | Ask Ferananda or post in the #do-op_wealthstewards |
+ | Wealth Stewardship |  |  | Ask Ferananda or post in the #do-op_wealthstewards Slack channel |
  | [Writing, Publishing, Sharing](https://github.com/metacurrency/ceptr-org/wiki/Writing%2C-Publishing%2C-Sharing) | Write deeper idea stuff, white papers, blog posts, web site, maybe other media (video/audio/podcast) |  |  |
 
 # Archived do-ops
